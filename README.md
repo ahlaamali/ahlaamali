@@ -1,5 +1,5 @@
-# Hiya! 👋 
-I'm a recent Computer Science graduate interested in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy leveraging technology to automate processes, solve problems, and build efficient applications.<br>
+# 🤓 Ahlaam Ali
+Hi, I'm a recent Computer Science graduate interested in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy leveraging technology to automate processes, solve problems, and build efficient applications.<br/>
 
 
 # 💻 Tech Stack:
