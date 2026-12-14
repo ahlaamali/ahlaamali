@@ -15,9 +15,9 @@
 
 <h1 data-importer="text" align="left">Featured Projects:</h2>
 
-**[AWS Resource Automation](https://github.com/ahlaamali/Python-Resource-Auomation)** — A Python-based automation tool for auditing AWS resources, monitoring cloud spending, and generating resource usage reports.
+**[AWS Resource Automation](https://github.com/ahlaamali/Python-Resource-Auomation)** — A Python automation tool for auditing AWS resources, monitoring cloud spending, and generating resource usage reports.
 
-**[Seasonal Colour Analysis](https://github.com/ahlaamali/Seasonal-Colour-Analysis)** — A full-stack application that helps users curate their wardrobe by identifying clothing items that complement their seasonal colour palette.
+**[Seasonal Colour Analysis](https://github.com/ahlaamali/Seasonal-Colour-Analysis)** — A full stack application that helps users curate their wardrobe by identifying clothing items that complement their seasonal colour palette.
 
 ###
 
