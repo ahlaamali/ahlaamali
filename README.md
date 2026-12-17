@@ -2,7 +2,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">Hi, I'm a recent Computer Science graduate interested in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy leveraging technology to automate processes, solve problems, and build efficient applications.</>
+<h4 data-importer="text" align="left">Hi, I'm a recent Computer Science graduate interested in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy leveraging technology to automate processes, solve problems, and build efficient applications.</>
 
 ###
 
@@ -19,7 +19,8 @@
 
 **[Seasonal Colour Analysis](https://github.com/ahlaamali/Seasonal-Colour-Analysis)** — A full stack application that helps users curate their wardrobe by identifying clothing items that complement their seasonal colour palette.
 
-###
 
-<img src="https://raw.githubusercontent.com/ahlaamali/ahlaamali/snake-output/snake.svg?v=2" alt="Snake animation" />
-###
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
