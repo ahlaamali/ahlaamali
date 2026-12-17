@@ -21,6 +21,5 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/ahlaamali/ahlaamali/snake-output/snake.svg" alt="Snake animation" />
-
+<img src="https://raw.githubusercontent.com/ahlaamali/ahlaamali/snake-output/snake.svg?v=2" alt="Snake animation" />
 ###
