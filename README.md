@@ -2,7 +2,7 @@
 
 ###
 
-<h4 data-importer="text" align="left">Hi, I'm a recent Computer Science graduate interested in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy leveraging technology to automate processes, solve problems, and build efficient applications.</>
+<p data-importer="text" align="left">Hi, I'm a recent Computer Science graduate with a particular interest in AWS, cloud infrastructure, cost optimization, and software engineering. I enjoy building efficient applications, automating processes, and exploring new technologies to real world problems.</>
 
 ###
 
