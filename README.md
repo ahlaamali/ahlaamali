@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="left">🤓 Ahlaam Ali</h1>
+<h1 data-importer="text" align="left">Ahlaam Ali</h1>
 
 ###
 
