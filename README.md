@@ -19,6 +19,7 @@
 
 **[Seasonal Colour Analysis](https://github.com/ahlaamali/Seasonal-Colour-Analysis)** — A full stack application that helps users curate their wardrobe by identifying clothing items that complement their seasonal colour palette.
 
+**Daily Cyber News** — In Progress: An automated cybersecurity news platform leveraging Python, ICM architecture, Gemini AI, and GitHub Actions to generate and publish daily reports through a React frontend.
 
 
 <div align="center">
